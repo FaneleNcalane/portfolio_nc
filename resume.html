@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Fanelesibonge Ncalane</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #34495e;
+            --text: #333;
+            --light-gray: #f4f4f4;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: #fff;
+        }
+        .header {
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .header-content h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header-content p {
+            margin: 5px 0 0;
+            font-size: 1.1em;
+            color: var(--accent);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            background: var(--light-gray);
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-title {
+            color: var(--primary);
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: '»';
+            margin-right: 10px;
+            color: #e74c3c; /* Reddish accent from the logo concept in OCR */
+            font-weight: bold;
+        }
+        .entry {
+            margin-bottom: 15px;
+        }
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .entry-title {
+            font-weight: bold;
+            font-size: 1.05em;
+        }
+        .entry-subtitle {
+            font-style: italic;
+            color: #555;
+        }
+        .entry-date {
+            font-family: monospace;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 3px;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            border-bottom: 1px dotted;
+        }
+        a:hover {
+            color: #e74c3c;
+        }
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            font-weight: bold;
+        }
+        .print-btn:hover {
+            background: var(--accent);
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                max-width: 100%;
+            }
+            .print-btn {
+                display: none;
+            }
+            a {
+                text-decoration: none;
+                color: #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">Download / Print PDF</button>
+
+    <div class="header">
+        <div class="header-content">
+            <h1>Fanelesibonge Ncalane</h1>
+            <p>Finance & Information Systems Graduate</p>
+        </div>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-item"><strong>Location:</strong>&nbsp;Ferndale, Randburg</div>
+        <div class="contact-item"><strong>Age:</strong>&nbsp;25</div>
+        <div class="contact-item"><strong>Languages:</strong>&nbsp;English, Sepedi</div>
+        <div class="contact-item"><strong>Driver's License:</strong>&nbsp;No</div>
+        <div class="contact-item" style="grid-column: span 2;">
+            <strong>Online:</strong>&nbsp;
+            <a href="https://github.com/FaneleNcalane">GitHub</a> | 
+            <a href="https://linkedin.com/in/fanelesibonge-ncalane">LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p>
+            I build web applications, from what you see on the screen to the logic running behind it. 
+            I love the puzzle of full-stack development: making a React front-end feel smooth and intuitive, 
+            while building a robust backend with Java or Node.js to make it all work. 
+            I'm passionate about clean APIs, smart database design, and getting everything running smoothly in the cloud. 
+            I'm looking for a team where I can roll up my sleeves and help build great software from start to finish.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Bachelor of Commerce: Finance, Information Systems & Technology</span>
+                <span class="entry-date">07/2025 - Current</span>
+            </div>
+            <div class="entry-subtitle">University of KwaZulu Natal</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+        <div class="entry">
+            <div class="entry-header">
+                <span class="entry-title">Internship</span>
+                <span class="entry-date">10/2025 – Current</span>
+            </div>
+            <div class="entry-subtitle">Capaciti</div>
+        </div>
+    </div>
+
+    <div class="skills-grid">
+        <div class="section">
+            <div class="section-title">Technical Proficiencies</div>
+            <ul>
+                <li>React</li>
+                <li>C#</li>
+                <li>Java</li>
+            </ul>
+        </div>
+        <div class="section">
+            <div class="section-title">Soft Skills</div>
+            <ul>
+                <li>Analytical Problem Solving</li>
+                <li>Collaboration & Communication</li>
+                <li>Adaptable</li>
+                <li>Commitment</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Achievements and Key Projects</div>
+        <ul>
+            <li>Portfolio Site: <a href="https://github.com/FaneleNcalane/site">github.com/FaneleNcalane/site</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Interests</div>
+        <ul>
+            <li>Tech community events & hackathons</li>
+            <li>Bricks Hackathon</li>
+            <li>Building full-stack web applications</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">References</div>
+        <p>
+            <strong>Ms. Kefiloe Mphye</strong> | Talent Development Coach | Capaciti<br>
+            Phone: 0813348416
+        </p>
+    </div>
+
+</body>
+</html>
